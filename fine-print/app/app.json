@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Fine Print",
+    "slug": "andrewweilerfine-print",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "fineprint",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.fineprint.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "app.fineprint.mobile"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#10191e"
+          }
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#E3120B"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "andrewweilers-team",
+    "extra": {
+      "eas": {
+        "projectId": "910b0c31-31bf-4f5e-8a97-0d1b056c03ab"
+      }
+    }
+  }
+}
